@@ -1,4 +1,4 @@
-# HALOWERK Developer Tools
+# HALOWERK
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,149 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HALOWERK Developer Tools is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://halowerk.com/
+HALOWERK provides pay-per-call APIs for AI agents, offering over 21,000 endpoints across 151 hubs without requiring accounts, API keys, or signup. Users can pay per request in USDC via x402, accessing tools for data conversion, web analysis, document processing, geodata, e‑commerce, media, blockchain, and more. The catalog is openly searchable and includes pricing, methods, and input schemas.
+
+**Areas:** Pay-per-call APIs · AI agents · Data verification · On‑chain services · Market data
+
+## HALOWERK on APIs.io
+
+Everything profiled for HALOWERK is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/halowerk-com/](https://apis.io/providers/halowerk-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [HALOWERK Address Validate API](https://apis.io/apis/halowerk-com/halowerk-com-address-validate-api/) — The Address Validate API from HALOWERK, for address validate.
+- [HALOWERK Agent Access API](https://apis.io/apis/halowerk-com/halowerk-com-agent-access-api/) — The Agent Access API from HALOWERK, for agent access.
+- [HALOWERK Api Discovery API](https://apis.io/apis/halowerk-com/halowerk-com-api-discovery-api/) — The Api Discovery API from HALOWERK, for api discovery.
+- [HALOWERK Business Resolve API](https://apis.io/apis/halowerk-com/halowerk-com-business-resolve-api/) — The Business Resolve API from HALOWERK, for business resolve.
+- [HALOWERK Claim Check API](https://apis.io/apis/halowerk-com/halowerk-com-claim-check-api/) — The Claim Check API from HALOWERK, for claim check.
+- [HALOWERK Currency Normalize API](https://apis.io/apis/halowerk-com/halowerk-com-currency-normalize-api/) — The Currency Normalize API from HALOWERK, for currency normalize.
+- [HALOWERK Data Clean API](https://apis.io/apis/halowerk-com/halowerk-com-data-clean-api/) — The Data Clean API from HALOWERK, for data clean.
+- [HALOWERK File Inspect API](https://apis.io/apis/halowerk-com/halowerk-com-file-inspect-api/) — The File Inspect API from HALOWERK, for file inspect.
+- [HALOWERK Hs Classify API](https://apis.io/apis/halowerk-com/halowerk-com-hs-classify-api/) — The Hs Classify API from HALOWERK, for hs classify.
+- [HALOWERK Iban Check API](https://apis.io/apis/halowerk-com/halowerk-com-iban-check-api/) — The Iban Check API from HALOWERK, for iban check.
+- [HALOWERK Image Preflight API](https://apis.io/apis/halowerk-com/halowerk-com-image-preflight-api/) — The Image Preflight API from HALOWERK, for image preflight.
+- [HALOWERK Injection Scan API](https://apis.io/apis/halowerk-com/halowerk-com-injection-scan-api/) — The Injection Scan API from HALOWERK, for injection scan.
+- [HALOWERK Json Repair API](https://apis.io/apis/halowerk-com/halowerk-com-json-repair-api/) — The Json Repair API from HALOWERK, for json repair.
+- [HALOWERK Phone Parse API](https://apis.io/apis/halowerk-com/halowerk-com-phone-parse-api/) — The Phone Parse API from HALOWERK, for phone parse.
+- [HALOWERK Pii Redact API](https://apis.io/apis/halowerk-com/halowerk-com-pii-redact-api/) — The Pii Redact API from HALOWERK, for pii redact.
+- [HALOWERK Route Matrix API](https://apis.io/apis/halowerk-com/halowerk-com-route-matrix-api/) — The Route Matrix API from HALOWERK, for route matrix.
+- [HALOWERK Sanctions Screen API](https://apis.io/apis/halowerk-com/halowerk-com-sanctions-screen-api/) — The Sanctions Screen API from HALOWERK, for sanctions screen.
+- [HALOWERK Secret Scan API](https://apis.io/apis/halowerk-com/halowerk-com-secret-scan-api/) — The Secret Scan API from HALOWERK, for secret scan.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [HALOWERK Agentic Access](https://apis.io/agentic-access/halowerk-com/halowerk-com-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [item](https://apis.io/schemas/halowerk-com/halowerk-com-item/)
+- [matrix](https://apis.io/schemas/halowerk-com/halowerk-com-matrix/)
+- [money](https://apis.io/schemas/halowerk-com/halowerk-com-money/)
+- [point](https://apis.io/schemas/halowerk-com/halowerk-com-point/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HALOWERK API Rules](https://apis.io/rules/halowerk-com/halowerk-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [HALOWERK Domain Security](https://apis.io/security/halowerk-com/halowerk-com-domain-security/)
+- [HALOWERK Trust Center](https://apis.io/security/halowerk-com/halowerk-com-trust-center/)
+- [HALOWERK Vulnerability Disclosure](https://apis.io/security/halowerk-com/halowerk-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [HALOWERK Plans Pricing](https://apis.io/plans/halowerk-com/halowerk-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://halowerk.com/)
+- [API reference](https://dev.halowerk.com/)
+- [Pricing](https://doc.halowerk.com/pricing)
+- [Sign up](https://halowerk.com/katalog/hub/registerwerk/)
+- [Compliance](https://security.halowerk.com/)
+- [Privacy policy](https://halowerk.com/datenschutz.php)
+
+## API Evangelist rating
+
+**Kin Score 46.7** — developing · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 54.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 7.0 |
+| Access clarity | 55.7 |
+
+**Agent readiness 28.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 31.2** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/halowerk-com/](https://apis.io/providers/halowerk-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HALOWERK: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/halowerk-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
